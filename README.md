@@ -1,1 +1,0 @@
-# COMM672_assignmentM2
